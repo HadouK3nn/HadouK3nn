@@ -45,7 +45,8 @@ Now I build the systems that catch those things **before** they turn into angry 
 |---|---|---|
 | Meta Ads reporting dashboard *(coaching client)* | Pulls ad results from the Meta API every day into Sheets and a live dashboard. Nobody updates it by hand | **785 leads at $1.24 each**, tracked automatically |
 | Lead screening pipeline *(Onlinework PH)* | n8n flow that checks raw profiles against the client's rules and keeps only the good ones | **1,226 profiles screened, 276 leads delivered** |
-| [ai-lead-pipeline](https://github.com/HadouK3nn/ai-lead-pipeline) | Finds Australian clinics, spots what's broken on their site and ads, then Claude drafts a personal email | Runs my own outreach |
+| [ai-lead-pipeline](https://github.com/HadouK3nn/ai-lead-pipeline) | Finds local service businesses on Google Maps, spots what they're missing, then Claude writes a personal cold email for each one | Runs every day on its own and leaves Gmail drafts |
+| [n8n-lead-enrichment](https://github.com/HadouK3nn/n8n-lead-enrichment) | n8n workflow that builds a B2B lead list: Apollo finds the companies, Hunter finds the decision makers, Google Sheets stores it all | Tested end to end, most emails at **99% confidence** |
 | HubSpot → GoHighLevel migration *(health practice)* | Cleaned the data, fixed phone numbers, mapped deals across several pipelines | Full CRM moved over |
 | [claude-skills](https://github.com/HadouK3nn/claude-skills) | The AI skills I use to run my agency: proposals, prospect audits, ad copy | Used on every new prospect |
 
